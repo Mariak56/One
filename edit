@@ -1,0 +1,1 @@
+echo "update $(date)" >> update.txt && git add update.txt && git commit -m "quick update" && git push
